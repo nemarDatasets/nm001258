@@ -1,0 +1,91 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Syed Muhammad Umair Arif": {},
+    "Adai Shomanov": {
+      "orcid": "0000-0001-8253-7474",
+      "affiliations": [
+        {
+          "name": "Nazarbayev University",
+          "identifier": "https://ror.org/052bx8q98",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Min-Ho Lee": {
+      "orcid": "0000-0002-5730-1715",
+      "affiliations": [
+        {
+          "name": "Nazarbayev University",
+          "identifier": "https://ror.org/052bx8q98",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/gs3j33khbf.3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001258",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001258",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG-XR: A Cross-Reality EEG Dataset for Neuroergonomic Analysis Across Desktop, Virtual, and Mixed Reality",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.08 GB (410 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG-XR is a cross-reality EEG dataset recorded from 17 healthy adults during a functionally matched 6x6 row-column visual-stimulation (P300 speller-style) task. The task was presented on a desktop monitor, an Oculus Quest 2 virtual reality headset, and a HoloLens 2 mixed reality headset across two sessions. It supports research on cognitive workload, time-on-task dynamics, visual fatigue, repeated-session stability, and EEG signal quality across display modalities.",
+  "methods_description": "Continuous EEG was recorded at 500 Hz from 16 channels (F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, O2) with Brain Products hardware. Each participant completed two sessions with three presentation conditions (Desktop, VR, MR), each with two task blocks using target strings COMPUTER_SCIENCE and WORLD_UNIVERSITY.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "mixed reality"
+    },
+    {
+      "term": "P300 speller"
+    },
+    {
+      "term": "neuroergonomics"
+    },
+    {
+      "term": "cognitive workload"
+    },
+    {
+      "term": "visual fatigue"
+    }
+  ],
+  "source_hash": "f1170280bdef65227e7309e72df5050b0987aff392adef5550dcf516c2268109"
+}
