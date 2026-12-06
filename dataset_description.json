@@ -1,0 +1,25 @@
+{
+  "Name": "EEG-XR: A Cross-Reality EEG Dataset for Neuroergonomic Analysis Across Desktop, Virtual, and Mixed Reality",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Syed Muhammad Umair Arif",
+    "Adai Shomanov",
+    "Min-Ho Lee"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/gs3j33khbf.3",
+      "URL": "https://data.mendeley.com/datasets/gs3j33khbf/3"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://data.mendeley.com/datasets/gs3j33khbf/3"
+  ],
+  "EthicsApprovals": [
+    "Recruit adult participants with normal or corrected-to-normal vision and obtain written informed consent under an approved institutional ethics protocol."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
