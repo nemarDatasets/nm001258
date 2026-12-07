@@ -32,7 +32,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 ## Licence and ethics status (2026-12-06)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Recruit adult participants with normal or corrected-to-normal vision and obtain written informed consent under an approved institutional ethics protocol.
+- Ethics: no ethics approval statement was found in the source record (Mendeley Data doi:10.17632/gs3j33khbf.3, which links no article). Its methods text only instructs to obtain written informed consent under an approved institutional ethics protocol and names no approving body, so `EthicsApprovals` is not set in dataset_description.json.
 
 ## At a glance
 

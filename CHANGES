@@ -1,3 +1,7 @@
+1.0.2 2026-12-07
+  - Removed EthicsApprovals: it held a methods instruction from the source record, not an approval statement naming an approving body. The README now says that no ethics approval statement was found in the source record.
+  - Version in dataset_description.json set to 1.0.2.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
