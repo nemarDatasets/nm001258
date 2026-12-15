@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-XR: A Cross-Reality EEG Dataset for Neuroergonomic Analysis Across Desktop, Virtual, and Mixed Reality",
-  "description": "EEG-XR is a controlled cross-reality EEG dataset recorded during a functionally matched visual-attention task (6 × 6 row-column P300 speller paradigm) presented on a desktop monitor, an immersive virtual reality headset, and an optical see-through mixed reality headset. Seventeen healthy adults completed two sessions per modality. The dataset supports research on cognitive workload, time-on-task dynamics, visual fatigue, repeated-session stability, and EEG signal quality across display modalities.",
-  "methods_description": "Continuous EEG was recorded at 500 Hz from 16 channels (F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, O2) with Brain Products hardware. Participants performed the same row-column visual-stimulation task on a 24-inch desktop monitor, an Oculus Quest 2 VR headset, and a Microsoft HoloLens 2 MR headset. Each modality included two blocks with target strings COMPUTER_SCIENCE and WORLD_UNIVERSITY, over two sessions.",
+  "description": "EEG-XR is a controlled cross-reality EEG dataset recorded while 17 healthy adults performed a functionally matched 6 × 6 row-column visual-stimulation (P300 speller-style) task. The task was presented on a desktop monitor, an Oculus Quest 2 virtual-reality headset, and a Microsoft HoloLens 2 mixed-reality headset across two sessions. It supports research on cognitive workload, time-on-task dynamics, visual fatigue, repeated-session stability, and EEG signal quality across display modalities.",
+  "methods_description": "Continuous EEG was recorded at 500 Hz from 16 channels (F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, O2) with a Brain Products system. Each of two sessions included Desktop (24-inch monitor), VR (Oculus Quest 2) and MR (HoloLens 2) conditions, with two task blocks per modality using the target strings COMPUTER_SCIENCE and WORLD_UNIVERSITY.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,13 +43,13 @@
       "term": "P300 speller"
     },
     {
-      "term": "neuroergonomics"
-    },
-    {
       "term": "cognitive workload"
     },
     {
       "term": "visual fatigue"
+    },
+    {
+      "term": "neuroergonomics"
     }
   ],
   "related_identifiers": [
@@ -87,5 +87,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5d991098b3c902a0cd696224659704832d1c13247a4a465f0c79f953b0abe928"
+  "source_hash": "74a55040b06f75cf68431c9f1384d1bd67cf65a632e80d35521252d02027f2b2"
 }
