@@ -18,5 +18,8 @@
     "https://data.mendeley.com/datasets/gs3j33khbf/3"
   ],
   "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "exempt: no ethics approval statement was found in the upstream registry record or linked publication."
+  ]
 }

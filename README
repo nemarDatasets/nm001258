@@ -37,3 +37,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 ## At a glance
 
 - 17 participant(s); 204 EEG recording(s); task(s): descs, deswu, mrcs, mrwu, vrcs, vrwu; device (sidecar): Brain Products; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
+
+## Ethics
+
+exempt: no ethics approval statement was found in the upstream registry record or linked publication.
