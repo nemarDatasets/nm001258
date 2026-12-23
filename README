@@ -1,43 +1,39 @@
 # EEG-XR: A Cross-Reality EEG Dataset for Neuroergonomic Analysis Across Desktop, Virtual, and Mixed Reality
 
 ## What this dataset is
-
-BIDS (raw) EEG dataset: EEG-XR: A Cross-Reality EEG Dataset for Neuroergonomic Analysis Across Desktop, Virtual, and Mixed Reality. This deposit contains 17 participant(s); 204 EEG recording(s); task(s): descs, deswu, mrcs, mrwu, vrcs, vrwu. Source record: https://data.mendeley.com/datasets/gs3j33khbf/3.
-EEG-XR is a controlled cross-reality electroencephalography dataset collected during a functionally matched visual-attention task presented across Desktop, immersive virtual reality, and optical see-through mixed reality. The dataset was designed to support research on cognitive workload, short-term time-on-task dynamics, visual-fatigue-related activity, repeated-session stability, P300 Speller, and EEG signal quality across different display modalities. Seventeen healthy adult participants completed two measurement sessions. In each session, participants performed the same 6 × 6 row-column visual-stimulation task under three presentation conditions: a 24-inch Desktop monitor, an Oculus Quest 2 virtual-reality headset, and a Microsoft HoloLens 2 mixed-reality headset. Each modality included two task blocks using the target strings COMPUTER_SCIENCE and WORLD_UNIVERSITY. The task layout, target structure, stimulation sequence, color configuration, nominal event timing, and participant instructions were maintained across modalities. Continuous EEG was recorded at 500 Hz from 16 channels: F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, and O2. The recordings are provide
-
-This BIDS dataset contains 204 recordings (204 BrainVision) from 17 subject labels, 20.1 h of data in total (measured from the file headers).
-
-
-## Citation and contact
-
-Syed Muhammad Umair Arif, Adai Shomanov, Min-Ho Lee. "EEG-XR: A Cross-Reality EEG Dataset for Neuroergonomic Analysis Across Desktop, Virtual, and Mixed Reality". https://data.mendeley.com/datasets/gs3j33khbf/3. This deposit is a signal-identical BIDS conversion of that release.
+Raw EEG in BIDS (BrainVision). Seventeen healthy adult participants performed the same 6 x 6 row-column visual-stimulation (P300 speller) task on a 24-inch desktop monitor, an Oculus Quest 2 virtual-reality headset and a Microsoft HoloLens 2 mixed-reality headset, in two measurement sessions. 16 channels (F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, O2), 500 Hz, right-mastoid reference, forehead ground. 17 subjects, 204 recordings, 20.1 h.
 
 ## Source
-Upstream record: EEG-XR: A Cross-Reality EEG Dataset for Neuroergonomic Analysis Across Desktop, Virtual, and Mixed Reality, https://doi.org/10.17632/gs3j33khbf.3 (CC-BY-4.0), retrieved 2026-12-06.
-Participant count: the upstream record's description states no participant count (its other files or its paper may); the 17 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+Upstream record: https://doi.org/10.17632/gs3j33khbf.3 (https://data.mendeley.com/datasets/gs3j33khbf/3), CC-BY-4.0. Authors: Syed Muhammad Umair Arif, Adai Shomanov, Min-Ho Lee.
 
-## What was converted
-- Every EEG/physiological recording in BrainVision format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
-- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
+## Labels
+Task = display condition and target string:
 
-- Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 204 of the 204 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
+| task | display | target string |
+|---|---|---|
+| descs | desktop monitor | COMPUTER_SCIENCE |
+| deswu | desktop monitor | WORLD_UNIVERSITY |
+| vrcs | virtual reality | COMPUTER_SCIENCE |
+| vrwu | virtual reality | WORLD_UNIVERSITY |
+| mrcs | mixed reality | COMPUTER_SCIENCE |
+| mrwu | mixed reality | WORLD_UNIVERSITY |
 
-## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: 204 .json file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+Measurement session: files without a run entity are upstream session 1; files with `run-2` are upstream session 2. The run entity here marks the session, not a repeated run within one session. Upstream modality order was desktop, VR, MR in session 1 and desktop, MR, VR in session 2, with COMPUTER_SCIENCE before WORLD_UNIVERSITY. Subject `sub-NN` is upstream participant code SNN.
 
-## Conversion
+## Events
+Marker codes, as given in the upstream methods: 4, 8, 12, 16, 20, 24 flash rows and 2, 6, 10, 14, 18, 22 flash columns (`Stimulus/S  N` in `trial_type`). The `value` column of `events.tsv` is an integer index assigned by the conversion software, not the marker code; use `trial_type`. The target character of each flash is not coded in the markers.
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+## Data quality
+The upstream description reports 203 complete recordings and one partial session-1 VR recording of participant S06. By file size this is `sub-06_task-vrwu` (session 1).
 
-## Licence and ethics status (2026-12-06)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics: no ethics approval statement was found in the source record (Mendeley Data doi:10.17632/gs3j33khbf.3, which links no article). Its methods text only instructs to obtain written informed consent under an approved institutional ethics protocol and names no approving body, so `EthicsApprovals` is not set in dataset_description.json.
-
-## At a glance
-
-- 17 participant(s); 204 EEG recording(s); task(s): descs, deswu, mrcs, mrwu, vrcs, vrwu; device (sidecar): Brain Products; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
+## What was converted and left out
+All 204 BrainVision recordings are included; signal files are byte-identical to upstream. File names and the references between header, marker and data files were changed, and the date field of the `New Segment` marker was replaced with a placeholder. Upstream per-recording .json files, inventories, preprocessing configurations and code are not included. No demographics are provided in this deposit.
 
 ## Ethics
+The source record (https://doi.org/10.17632/gs3j33khbf.3) does not report an ethics approval or IRB determination for this study. Its methods text instructs to obtain written informed consent under an approved institutional ethics protocol but names no approving body. `EthicsApprovals` is therefore omitted, and no exemption is claimed.
 
-exempt: no ethics approval statement was found in the upstream registry record or linked publication.
+## License
+CC-BY-4.0, matching the source record. See LICENSE.
+
+## Citation
+Arif, S. M. U., Shomanov, A., Lee, M.-H. EEG-XR: A Cross-Reality EEG Dataset for Neuroergonomic Analysis Across Desktop, Virtual, and Mixed Reality. Mendeley Data, V3. https://doi.org/10.17632/gs3j33khbf.3

@@ -1,3 +1,9 @@
+1.0.3	2026-12-23
+	- Removed the "exempt" ethics claim; README states that the source reports no ethics determination.
+	- README rewritten: task and session key, marker codes, the partial S06 recording, reference and ground.
+	- EEG reference and ground added to sidecars; events.json describes marker codes.
+	- Signal files unchanged.
+
 1.0.2 2026-12-15
   - Removed EthicsApprovals: it held a methods instruction from the source record, not an approval statement naming an approving body. The README now says that no ethics approval statement was found in the source record.
   - Version in dataset_description.json set to 1.0.2.
