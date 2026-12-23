@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-XR: A Cross-Reality EEG Dataset for Neuroergonomic Analysis Across Desktop, Virtual, and Mixed Reality",
-  "description": "EEG-XR is a controlled cross-reality EEG dataset recorded while 17 healthy adults performed a functionally matched 6 × 6 row-column visual-stimulation (P300 speller-style) task. The task was presented on a desktop monitor, an Oculus Quest 2 virtual-reality headset, and a Microsoft HoloLens 2 mixed-reality headset across two sessions. It supports research on cognitive workload, time-on-task dynamics, visual fatigue, repeated-session stability, and EEG signal quality across display modalities.",
-  "methods_description": "Continuous EEG was recorded at 500 Hz from 16 channels (F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, O2) with a Brain Products system. Each of two sessions included Desktop (24-inch monitor), VR (Oculus Quest 2) and MR (HoloLens 2) conditions, with two task blocks per modality using the target strings COMPUTER_SCIENCE and WORLD_UNIVERSITY.",
+  "description": "EEG-XR is a BIDS-formatted raw EEG dataset from 17 healthy adults performing a 6x6 row-column P300 speller task on a desktop monitor, an Oculus Quest 2 virtual-reality headset, and a Microsoft HoloLens 2 mixed-reality headset. Data were recorded in two sessions per participant, giving 204 recordings (about 20.1 h) from 16 channels at 500 Hz. The dataset supports neuroergonomic comparison of brain-computer interface paradigms across display modalities.",
+  "methods_description": "16-channel EEG (F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, O2) was recorded at 500 Hz with a right-mastoid reference and forehead ground. Participants spelled the target strings COMPUTER_SCIENCE and WORLD_UNIVERSITY using row and column flashes on each of three displays, in two sessions with different modality orders. Stimulus markers code the flashed rows (4-24) and columns (2-22).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,19 +34,16 @@
       "term": "EEG"
     },
     {
+      "term": "P300 speller"
+    },
+    {
       "term": "virtual reality"
     },
     {
       "term": "mixed reality"
     },
     {
-      "term": "P300 speller"
-    },
-    {
-      "term": "cognitive workload"
-    },
-    {
-      "term": "visual fatigue"
+      "term": "brain-computer interface"
     },
     {
       "term": "neuroergonomics"
@@ -87,5 +84,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "74a55040b06f75cf68431c9f1384d1bd67cf65a632e80d35521252d02027f2b2"
+  "source_hash": "b23db38b1e7b5fed3b0599f8d03baa5d25c87dd57cd5108dafc42c8546568486"
 }
