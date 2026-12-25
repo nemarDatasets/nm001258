@@ -1,12 +1,18 @@
+1.0.6	2026-12-25
+	- README Ethics section shortened to the quoted source text and the related article.
+	- Version in dataset_description.json aligned with CHANGES (it had stayed at 1.0.4); reworded the 1.0.3 ethics entry to say what was removed.
+	- Signal files unchanged.
+
 1.0.5	2026-12-25
 	- Removed residual exemption phrasing from README and CHANGES ethics notes.
+
 1.0.4	2026-12-25
 	- README Ethics section now quotes the consent and ethics-protocol sentence of the source record, and reports a related article by the authors with its cohort difference.
 	- README states that version 3 of the source record was converted and that version 4 exists.
 	- Signal files unchanged.
 
 1.0.3	2026-12-23
-	- Clarified ethics disclosure in README to match the source record and related publication.
+	- Removed an unsupported ethics exemption claim and revised the README ethics section.
 	- README rewritten: task and session key, marker codes, the partial S06 recording, reference and ground.
 	- EEG reference and ground added to sidecars; events.json describes marker codes.
 	- Signal files unchanged.

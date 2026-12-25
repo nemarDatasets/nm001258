@@ -30,7 +30,7 @@ The upstream description reports 203 complete recordings and one partial session
 All 204 BrainVision recordings are included; signal files are byte-identical to upstream. File names and the references between header, marker and data files were changed, and the date field of the `New Segment` marker was replaced with a placeholder. Upstream per-recording .json files, inventories, preprocessing configurations and code are not included. No demographics are provided in this deposit.
 
 ## Ethics
-The methods text of the source record (https://doi.org/10.17632/gs3j33khbf.3) says: "Recruit adult participants with normal or corrected-to-normal vision and obtain written informed consent under an approved institutional ethics protocol." The record names no committee and gives no protocol number.
+The methods text of the source record (https://doi.org/10.17632/gs3j33khbf.3) says: "Recruit adult participants with normal or corrected-to-normal vision and obtain written informed consent under an approved institutional ethics protocol."
 
 A 2025 article by two of the dataset authors and other coauthors (https://doi.org/10.1007/s10055-025-01286-y) describes the same three displays, target strings, 16-channel montage and two-session design, and says: "The P300 Speller experimental study was reviewed and approved by the Institutional Review Board at Nazarbayev University." That article recruited 21 participants and analysed the EEG of 13, while this dataset has 17. Neither source says that the two cohorts are the same, so the article's approval is reported here as related information only. `EthicsApprovals` is left unset.
 
