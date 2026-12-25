@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-XR: A Cross-Reality EEG Dataset for Neuroergonomic Analysis Across Desktop, Virtual, and Mixed Reality",
-  "description": "EEG-XR is a raw, BIDS-formatted 16-channel EEG dataset from 17 healthy adults performing a 6x6 row-column P300 speller task on a desktop monitor, an Oculus Quest 2 virtual-reality headset, and a Microsoft HoloLens 2 mixed-reality headset. Each participant completed two measurement sessions, giving 204 recordings (about 20.1 h) that support neuroergonomic comparison of visual-stimulation interfaces across realities.",
-  "methods_description": "EEG was recorded at 500 Hz from 16 channels (F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, O2) with a right-mastoid reference and forehead ground. Participants spelled the target strings COMPUTER_SCIENCE and WORLD_UNIVERSITY on each display across two sessions. Rows and columns were flashed, and the stimulus markers were stored in BrainVision format.",
+  "description": "EEG-XR is a raw, BIDS-formatted EEG dataset from 17 healthy adults performing a 6x6 row-column P300 speller task on three displays: a desktop monitor, an Oculus Quest 2 virtual-reality headset and a Microsoft HoloLens 2 mixed-reality headset. Each participant completed two sessions, giving 204 recordings (about 20.1 h) of 16-channel EEG at 500 Hz. The dataset supports neuroergonomic and brain-computer interface comparisons across desktop, virtual and mixed reality.",
+  "methods_description": "16-channel EEG (F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, O2) was recorded at 500 Hz with a right-mastoid reference and forehead ground. Participants performed a row-column P300 speller task spelling COMPUTER_SCIENCE and WORLD_UNIVERSITY on each display across two sessions. The order of display modalities differed between sessions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,13 +37,13 @@
       "term": "P300 speller"
     },
     {
+      "term": "brain-computer interface"
+    },
+    {
       "term": "virtual reality"
     },
     {
       "term": "mixed reality"
-    },
-    {
-      "term": "brain-computer interface"
     },
     {
       "term": "neuroergonomics"
@@ -92,5 +92,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7a564a10e7c220032fd64ab4f1dcd64c34cd8978beb49712670db2f88c9ba65c"
+  "source_hash": "8fad37f918c32f125ee12ab32e14549f5afaf47deb3f88a51d8b65720e6653a6"
 }
