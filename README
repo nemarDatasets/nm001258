@@ -4,7 +4,7 @@
 Raw EEG in BIDS (BrainVision). Seventeen healthy adult participants performed the same 6 x 6 row-column visual-stimulation (P300 speller) task on a 24-inch desktop monitor, an Oculus Quest 2 virtual-reality headset and a Microsoft HoloLens 2 mixed-reality headset, in two measurement sessions. 16 channels (F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, O2), 500 Hz, right-mastoid reference, forehead ground. 17 subjects, 204 recordings, 20.1 h.
 
 ## Source
-Upstream record: https://doi.org/10.17632/gs3j33khbf.3 (https://data.mendeley.com/datasets/gs3j33khbf/3), CC-BY-4.0. Authors: Syed Muhammad Umair Arif, Adai Shomanov, Min-Ho Lee.
+Upstream record: https://doi.org/10.17632/gs3j33khbf.3 (https://data.mendeley.com/datasets/gs3j33khbf/3), CC-BY-4.0. Authors: Syed Muhammad Umair Arif, Adai Shomanov, Min-Ho Lee. This conversion uses version 3; the upstream record has since published version 4 (2026-12-17), which was not used.
 
 ## Labels
 Task = display condition and target string:
@@ -30,7 +30,9 @@ The upstream description reports 203 complete recordings and one partial session
 All 204 BrainVision recordings are included; signal files are byte-identical to upstream. File names and the references between header, marker and data files were changed, and the date field of the `New Segment` marker was replaced with a placeholder. Upstream per-recording .json files, inventories, preprocessing configurations and code are not included. No demographics are provided in this deposit.
 
 ## Ethics
-The source record (https://doi.org/10.17632/gs3j33khbf.3) does not report an ethics approval or IRB determination for this study. Its methods text instructs to obtain written informed consent under an approved institutional ethics protocol but names no approving body. `EthicsApprovals` is therefore omitted, and no exemption is claimed.
+The methods text of the source record (https://doi.org/10.17632/gs3j33khbf.3) says: "Recruit adult participants with normal or corrected-to-normal vision and obtain written informed consent under an approved institutional ethics protocol." The record names no committee and gives no protocol number.
+
+A 2025 article by two of the dataset authors and other coauthors (https://doi.org/10.1007/s10055-025-01286-y) describes the same three displays, target strings, 16-channel montage and two-session design, and says: "The P300 Speller experimental study was reviewed and approved by the Institutional Review Board at Nazarbayev University." That article recruited 21 participants and analysed the EEG of 13, while this dataset has 17. Neither source says that the two cohorts are the same, so the article's approval is reported here as related information only. `EthicsApprovals` is left unset and no exemption is claimed.
 
 ## License
 CC-BY-4.0, matching the source record. See LICENSE.

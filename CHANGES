@@ -1,3 +1,8 @@
+1.0.4	2026-12-25
+	- README Ethics section now quotes the consent and ethics-protocol sentence of the source record, and reports a related article by the authors with its cohort difference.
+	- README states that version 3 of the source record was converted and that version 4 exists.
+	- Signal files unchanged.
+
 1.0.3	2026-12-23
 	- Removed the "exempt" ethics claim; README states that the source reports no ethics determination.
 	- README rewritten: task and session key, marker codes, the partial S06 recording, reference and ground.
