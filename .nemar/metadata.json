@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-XR: A Cross-Reality EEG Dataset for Neuroergonomic Analysis Across Desktop, Virtual, and Mixed Reality",
-  "description": "EEG-XR is a BIDS-formatted raw EEG dataset from 17 healthy adults performing a 6x6 row-column P300 speller task on a desktop monitor, an Oculus Quest 2 virtual-reality headset, and a Microsoft HoloLens 2 mixed-reality headset. Data were recorded in two sessions per participant, giving 204 recordings (about 20.1 h) from 16 channels at 500 Hz. The dataset supports neuroergonomic comparison of brain-computer interface paradigms across display modalities.",
-  "methods_description": "16-channel EEG (F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, O2) was recorded at 500 Hz with a right-mastoid reference and forehead ground. Participants spelled the target strings COMPUTER_SCIENCE and WORLD_UNIVERSITY using row and column flashes on each of three displays, in two sessions with different modality orders. Stimulus markers code the flashed rows (4-24) and columns (2-22).",
+  "description": "EEG-XR is a raw, BIDS-formatted 16-channel EEG dataset from 17 healthy adults performing a 6x6 row-column P300 speller task on a desktop monitor, an Oculus Quest 2 virtual-reality headset, and a Microsoft HoloLens 2 mixed-reality headset. Each participant completed two measurement sessions, giving 204 recordings (about 20.1 h) that support neuroergonomic comparison of visual-stimulation interfaces across realities.",
+  "methods_description": "EEG was recorded at 500 Hz from 16 channels (F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, O2) with a right-mastoid reference and forehead ground. Participants spelled the target strings COMPUTER_SCIENCE and WORLD_UNIVERSITY on each display across two sessions. Rows and columns were flashed, and the stimulus markers were stored in BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -47,6 +47,9 @@
     },
     {
       "term": "neuroergonomics"
+    },
+    {
+      "term": "event-related potentials"
     }
   ],
   "related_identifiers": [
@@ -64,6 +67,11 @@
       "identifier": "https://nemar.org/dataset/nm001258",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1007/s10055-025-01286-y",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -84,5 +92,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b23db38b1e7b5fed3b0599f8d03baa5d25c87dd57cd5108dafc42c8546568486"
+  "source_hash": "7a564a10e7c220032fd64ab4f1dcd64c34cd8978beb49712670db2f88c9ba65c"
 }
