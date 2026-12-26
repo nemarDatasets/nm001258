@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-XR: A Cross-Reality EEG Dataset for Neuroergonomic Analysis Across Desktop, Virtual, and Mixed Reality",
-  "description": "EEG-XR is a raw BIDS-formatted EEG dataset from 17 healthy adults performing a 6x6 row-column P300 speller task on a desktop monitor, an Oculus Quest 2 virtual-reality headset, and a HoloLens 2 mixed-reality headset. Each participant completed two measurement sessions, giving 204 recordings (about 20.1 hours) of 16-channel EEG at 500 Hz. The dataset supports neuroergonomic comparison of brain responses across cross-reality displays.",
-  "methods_description": "16 EEG channels (F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, O2) were recorded at 500 Hz with a right-mastoid reference and forehead ground. Participants spelled the target strings COMPUTER_SCIENCE and WORLD_UNIVERSITY with a P300 speller on each display (desktop, VR, MR) across two sessions. Rows and columns were flashed with distinct marker codes.",
+  "description": "EEG-XR is a raw 16-channel EEG dataset (500 Hz) from 17 healthy adults performing the same 6x6 row-column P300 speller task on a desktop monitor, a virtual-reality headset (Oculus Quest 2) and a mixed-reality headset (HoloLens 2). Each participant completed two measurement sessions, giving 204 recordings (about 20.1 hours). The dataset supports neuroergonomic comparison of brain-computer interface use across cross-reality displays.",
+  "methods_description": "Participants spelled two target strings (COMPUTER_SCIENCE and WORLD_UNIVERSITY) with a P300 speller on each of three displays: a 24-inch desktop monitor, an Oculus Quest 2 VR headset and a Microsoft HoloLens 2 MR headset. EEG was recorded in BrainVision format from 16 channels (F3, Fz, F4, FC1, FC2, C3, Cz, C4, CP1, CP2, P3, Pz, P4, O1, Oz, O2) at 500 Hz with a right-mastoid reference and forehead ground. Rows and columns were flashed with distinct marker codes. Display order differed between session 1 (desktop, VR, MR) and session 2 (desktop, MR, VR).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,6 +31,11 @@
   },
   "keywords": [
     {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
       "term": "EEG"
     },
     {
@@ -47,9 +52,6 @@
     },
     {
       "term": "neuroergonomics"
-    },
-    {
-      "term": "event-related potentials"
     }
   ],
   "related_identifiers": [
@@ -80,7 +82,7 @@
     "eeg"
   ],
   "sizes": [
-    "1.08 GB (410 files)"
+    "1.08 GB (409 files)"
   ],
   "formats": [
     ".eeg",
@@ -92,5 +94,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a52385c61fdcce6af9ff09205fd5bdac7058b86a8297b2aeab383c6d97130c91"
+  "source_hash": "e6087db61f1d8c416a6a1407f78d215f29b30de25e65788e2a5dfc3c37fa7eb0"
 }
